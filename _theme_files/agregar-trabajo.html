@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="icon" type="image/png" href="/favicon.ico" />
+    <title>Trabajos de React | Conviértete en desarrollador de React</title>
+  </head>
+  <body>
+    <nav class="bg-indigo-700 border-b border-indigo-500">
+      <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
+        <div class="flex h-20 items-center justify-between">
+          <div
+            class="flex flex-1 items-center justify-center md:items-stretch md:justify-start"
+          >
+            <a class="flex flex-shrink-0 items-center mr-4" href="index.html">
+              <img
+                class="h-10 w-auto"
+                src="images/logo.png"
+                alt="React Trabajos"
+              />
+              <span class="hidden md:block text-white text-2xl font-bold ml-2"
+                >Trabajos de React</span
+              >
+            </a>
+            <div class="md:ml-auto">
+              <div class="flex space-x-2">
+                <a
+                  href="index.html"
+                  class="text-white hover:bg-gray-900 hover:text-white rounded-md px-3 py-2"
+                  >Inicio</a
+                >
+                <a
+                  href="trabajos.html"
+                  class="text-white hover:bg-gray-900 hover:text-white rounded-md px-3 py-2"
+                  >Trabajos</a
+                >
+                <a
+                  href="agregar-trabajo.html"
+                  class="text-white bg-black hover:bg-gray-900 hover:text-white rounded-md px-3 py-2"
+                  >Agregar Trabajo</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section class="bg-indigo-50">
+      <div class="container m-auto max-w-2xl py-24">
+        <div
+          class="bg-white px-6 py-8 mb-4 shadow-md rounded-md border m-4 md:m-0"
+        >
+          <form>
+            <h2 class="text-3xl text-center font-semibold mb-6">Agregar Trabajo</h2>
+
+            <div class="mb-4">
+              <label for="type" class="block text-gray-700 font-bold mb-2"
+                >Tipo de trabajo</label
+              >
+              <select
+                id="type"
+                name="type"
+                class="border rounded w-full py-2 px-3"
+                required
+              >
+                <option value="Tiempo completo">Tiempo completo</option>
+                <option value="Medio tiempo">Medio tiempo</option>
+                <option value="Remoto">Remoto</option>
+                <option value="Pasantía">Pasantía</option>
+              </select>
+            </div>
+
+            <div class="mb-4">
+              <label class="block text-gray-700 font-bold mb-2"
+                >Nombre del listado de Trabajo</label
+              >
+              <input
+                type="text"
+                id="title"
+                name="title"
+                class="border rounded w-full py-2 px-3 mb-2"
+                placeholder="eg. Beautiful Apartment In Miami"
+                required
+              />
+            </div>
+            <div class="mb-4">
+              <label
+                for="descripcion"
+                class="block text-gray-700 font-bold mb-2"
+                >Descripción</label
+              >
+              <textarea
+                id="descripcion"
+                name="descripcion"
+                class="border rounded w-full py-2 px-3"
+                rows="4"
+                placeholder="Agregar cualquier tarea, expectativas, requisitos, etc. del trabajo"
+              ></textarea>
+            </div>
+
+            <div class="mb-4">
+              <label for="type" class="block text-gray-700 font-bold mb-2"
+                >Salario</label
+              >
+              <select
+                id="Salario"
+                name="Salario"
+                class="border rounded w-full py-2 px-3"
+                required
+              >
+                <option value="Abajo de $50K">Abajo de $50K</option>
+                <option value="$50K - 60K">$50K - $60K</option>
+                <option value="$60K - 70K">$60K - $70K</option>
+                <option value="$70K - 80K">$70K - $80K</option>
+                <option value="$80K - 90K">$80K - $90K</option>
+                <option value="$90K - 100K">$90K - $100K</option>
+                <option value="$100K - 125K">$100K - $125K</option>
+                <option value="$125K - 150K">$125K - $150K</option>
+                <option value="$150K - 175K">$150K - $175K</option>
+                <option value="$175K - 200K">$175K - $200K</option>
+                <option value="Arriba de $200K">Arriba de $200K</option>
+              </select>
+            </div>
+
+            <div class='mb-4'>
+              <label class='block text-gray-700 font-bold mb-2'>
+                Locación
+              </label>
+              <input
+                type='text'
+                id='locacion'
+                name='locacion'
+                class='border rounded w-full py-2 px-3 mb-2'
+                placeholder='Ubicación de la empresa'
+                required           
+              />
+            </div>
+
+            <h3 class="text-2xl mb-5">Información de la empresa</h3>
+
+            <div class="mb-4">
+              <label for="empresa" class="block text-gray-700 font-bold mb-2"
+                >Nombre de la empresa</label
+              >
+              <input
+                type="text"
+                id="empresa"
+                name="empresa"
+                class="border rounded w-full py-2 px-3"
+                placeholder="Nombre de la empresa"
+              />
+            </div>
+
+            <div class="mb-4">
+              <label
+                for="Información de la empresa"
+                class="block text-gray-700 font-bold mb-2"
+                >Información de la empresa</label
+              >
+              <textarea
+                id="Información de la empresa"
+                name="Información de la empresa"
+                class="border rounded w-full py-2 px-3"
+                rows="4"
+                placeholder="¿A qué se dedica su empresa?"
+              ></textarea>
+            </div>
+
+            <div class="mb-4">
+              <label
+                for="correo_electrónico_de_contacto"
+                class="block text-gray-700 font-bold mb-2"
+                >Correo electrónico de contacto</label
+              >
+              <input
+                type="email"
+                id="correo_electrónico_de_contacto"
+                name="correo_electrónico_de_contacto"
+                class="border rounded w-full py-2 px-3"
+                placeholder="Agregar correo electrónico para solicitantes"
+                required
+              />
+            </div>
+            <div class="mb-4">
+              <label
+                for="telefono_de_contacto"
+                class="block text-gray-700 font-bold mb-2"
+                >Teléfono de contacto</label
+              >
+              <input
+                type="tel"
+                id="telefono_de_contacto"
+                name="telefono_de_contacto"
+                class="border rounded w-full py-2 px-3"
+                placeholder="Teléfono opcional para solicitantes"
+              />
+            </div>
+
+            <div>
+              <button
+                class="bg-indigo-500 hover:bg-indigo-600 text-white font-bold py-2 px-4 rounded-full w-full focus:outline-none focus:shadow-outline"
+                type="submit"
+              >
+                Agregar Trabajo
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
